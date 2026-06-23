@@ -1,4 +1,4 @@
-1. What is Version Control and Why is it Important? Explain in detail.
+1. What is Version Control and Why is it Important?
 
 Version control is a system that tracks changes made to files and code over time. It helps developers manage different versions of a project and restore previous versions if needed.
 

@@ -1,0 +1,48 @@
+1. What is Version Control and Why is it Important?
+
+Version control is a system that tracks changes made to files and code over time. It helps developers manage different versions of a project and restore previous versions if needed.
+
+Importance:
+
+Tracks changes in code.
+Prevents loss of work.
+Helps teams collaborate.
+Allows recovery of previous versions.
+2. Why Do Developers Use Git?
+
+Git is a version control tool used by developers to manage source code.
+
+Reasons for using Git:
+
+Tracks code changes.
+Supports teamwork and collaboration.
+Allows branching and merging.
+Makes it easy to restore old versions.
+3. Common Problems Git Solves
+Prevents accidental overwriting of code.
+Keeps a history of all changes.
+Helps multiple developers work together.
+Allows recovery from mistakes or bugs.
+4. Difference Between Git and GitHub
+
+Git
+
+A version control system.
+Tracks changes in code.
+Works locally on a computer.
+
+GitHub
+
+A cloud-based platform for Git repositories.
+Used to store, share, and collaborate on code online.
+Provides features like pull requests and issue tracking.
+5. Centralized vs Distributed Version Control Systems
+Centralized Version Control (CVCS)
+Uses one central server to store files.
+Developers connect to the server to access code.
+Example: SVN (Subversion).
+Distributed Version Control (DVCS)
+Each developer has a complete copy of the repository.
+Can work offline.
+Faster and more reliable.
+Example: Git.
